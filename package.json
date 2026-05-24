@@ -1,0 +1,33 @@
+{
+  "name": "malbox",
+  "version": "0.3.0",
+  "description": "Render Malayalam text in any terminal — rasterized to ANSI half-blocks so font shaping always works",
+  "type": "module",
+  "bin": {
+    "malbox": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsup src/index.ts src/cli.ts --format esm --dts --clean --target node20",
+    "dev": "tsx src/cli.ts",
+    "start": "node dist/cli.js",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["malayalam", "terminal", "cli", "ansi", "unicode", "halfblock"],
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "sharp": "^0.33.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "tsup": "^8.2.4",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.4",
+    "vitest": "^2.0.5"
+  }
+}
