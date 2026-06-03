@@ -1,7 +1,7 @@
 {
   "name": "malbox",
   "version": "0.3.0",
-  "description": "Render Malayalam text in any terminal — rasterized to ANSI half-blocks so font shaping always works",
+  "description": "Render Malayalam text as rounded box-drawing glyphs in any terminal",
   "type": "module",
   "bin": {
     "malbox": "./dist/cli.js"
@@ -16,12 +16,11 @@
     "test": "vitest run",
     "prepublishOnly": "npm run build"
   },
-  "keywords": ["malayalam", "terminal", "cli", "ansi", "unicode", "halfblock"],
+  "keywords": ["malayalam", "terminal", "cli", "ansi", "unicode", "box-drawing"],
   "license": "MIT",
   "engines": { "node": ">=20" },
   "dependencies": {
-    "commander": "^12.1.0",
-    "sharp": "^0.33.5"
+    "commander": "^12.1.0"
   },
   "devDependencies": {
     "@types/node": "^20.14.10",
